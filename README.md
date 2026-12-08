@@ -37,22 +37,22 @@ Total: **4,738** lines of code across **32** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,366 · **Forks**: 57 · **Open issues**: 164 · **Contributors**: 14
+- **Stars**: 1,367 · **Forks**: 57 · **Open issues**: 165 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 84 · **Open PRs**: 10 · **Closed issues**: 93 · **Open issues**: 71 · **Commits**: 240
+- **Releases**: 6 · **Merged PRs**: 84 · **Open PRs**: 10 · **Closed issues**: 93 · **Open issues**: 72 · **Commits**: 240
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 2 | 2 | 2 | 1 | 0 |
-| 90d | 2026-09-07 | 0 | 2 | 2 | 3 | 2 | 2 |
-| last180d | 2026-06-09 | 0 | 4 | 3 | 4 | 3 | 6 |
-| 360d | 2025-12-11 | 0 | 11 | 6 | 4 | 13 | 19 |
-| last720d | 2024-12-16 | 1 | 12 | 8 | 6 | 23 | 33 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-09 | 0 | 2 | 2 | 2 | 2 | 0 |
+| 90d | 2026-09-09 | 0 | 2 | 2 | 3 | 3 | 2 |
+| last180d | 2026-06-11 | 0 | 4 | 3 | 4 | 4 | 6 |
+| 360d | 2025-12-13 | 0 | 10 | 6 | 4 | 14 | 19 |
+| last720d | 2024-12-18 | 1 | 12 | 8 | 6 | 24 | 33 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for lemurs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:04:27Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:23:32Z._
