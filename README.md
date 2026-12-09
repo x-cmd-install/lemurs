@@ -37,7 +37,7 @@ Total: **4,738** lines of code across **32** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,367 · **Forks**: 57 · **Open issues**: 165 · **Contributors**: 14
+- **Stars**: 1,368 · **Forks**: 57 · **Open issues**: 165 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **4,738** lines of code across **32** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-09 | 0 | 2 | 2 | 2 | 2 | 0 |
-| 90d | 2026-09-09 | 0 | 2 | 2 | 3 | 3 | 2 |
-| last180d | 2026-06-11 | 0 | 4 | 3 | 4 | 4 | 6 |
-| 360d | 2025-12-13 | 0 | 10 | 6 | 4 | 14 | 19 |
-| last720d | 2024-12-18 | 1 | 12 | 8 | 6 | 24 | 33 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-10 | 0 | 2 | 2 | 2 | 2 | 0 |
+| 90d | 2026-09-10 | 0 | 2 | 2 | 3 | 3 | 2 |
+| last180d | 2026-06-12 | 0 | 4 | 3 | 4 | 4 | 6 |
+| 360d | 2025-12-14 | 0 | 10 | 6 | 4 | 14 | 19 |
+| last720d | 2024-12-19 | 1 | 12 | 8 | 6 | 24 | 33 |
 
 ## Release assets
 
@@ -65,6 +65,16 @@ Total: **4,738** lines of code across **32** files in the top 5 languages.
 | [source.tar.gz](https://github.com/coastalwhite/lemurs/releases/download/v0.4.0/source.tar.gz) | 73.4 KiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/coastalwhite/lemurs/releases/download/v0.4.0/source.tar.gz.sha256) | 81 B | `other` |
 
+## Distribution status
+
+Reported by **21** distros on [repology.org](https://repology.org/project/lemurs). **15** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.4.0` | ✅ latest |
+| Nix unstable | `0.4.0` | ✅ latest |
+| Void | `0.4.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for lemurs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lemurs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +84,4 @@ Install metadata for lemurs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:23:32Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:04:52Z._
